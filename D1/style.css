@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: beige;
+    color: black;
+    line-height: 1.6;
+}
+header{
+    background-color: #15030a;
+    padding: 20px;
+    color: white;
+}
+header h1{
+    text-align: center;
+    margin-bottom: 15px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row ;
+    justify-content: flex-end;
+    gap: 30px;
+}
+nav a{
+    color: rgb(253, 253, 253);
+    font-weight: bold;
+    text-decoration: none;
+}
+nav a:hover{
+    color: rgb(161, 146, 11);
+}
+section{
+    background: white;
+    margin: 30px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px grey;
+}
+article{
+    margin-top: 20px ;
+}
+button{
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+button:hover{
+    background: #1d4ed8;
+}
+input,
+textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+footer{
+    background: #1f2937;
+    color: white;
+    text-align: center;
+    margin-top:20px ;
+    padding: 20px;
+}
+.feat-cont{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.feat-cont article{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+
+    flex:1;
+}
+.feat-cont article:hover{
+    transform: translateY(-8px);
+    transition: 0.4s;
+}
